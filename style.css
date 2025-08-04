@@ -1,0 +1,210 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}  
+
+body{
+    font-family: 'Libertinus Sans';
+    background-color:  #F3F4F6;
+     
+}
+ .icons{
+    width: 100%;
+    height: auto;
+   display:flex;
+     flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color:#47306B;
+    color: aliceblue;
+ }
+
+ .icons i{
+     font-size: 20px;
+    padding: 10px;
+    
+ }
+
+ .icons i:hover{
+    color: lightblue;
+    
+ }
+
+ #header{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(img.jpg);
+    background-position: center;
+    background-size: cover;
+    height:100vh;
+    text-align: center;
+    color: antiquewhite;
+    
+}
+
+ #header h1{
+    font-size: 100px;
+    padding-top: 120px;
+ }
+
+ #header  h4{
+    font-size: 50px;
+   
+ }
+
+ .card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  align-items: center;     
+  gap: 20px;               
+  margin: 30px auto;      
+  max-width: 1200px;       
+}
+
+
+ 
+
+ .flip-card img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    padding: 20px;
+
+ }
+
+
+ .flip-card i:hover{
+    color: lightblue;
+ }
+
+
+
+.flip-card {
+  background-color: transparent;
+  width: 350px;
+  height: 350px;
+  box-shadow: 10px 10px 5px rgba(39, 39, 39, 0.6);
+  perspective: 1000px; 
+  color: #F3F4F6;
+  margin: 20px ;
+  cursor: pointer;
+  border-radius: 25px;
+  
+}
+
+/* This container is needed to position the front and back side */
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+   border-radius: 25px;
+  
+}
+
+/* Do an horizontal flip when you move the mouse over the flip box container */
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+  background-color: #52406f;
+}
+
+/* Position the front and back side */
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden; /* Safari */
+  backface-visibility: hidden;
+}
+
+/* Style the front side (fallback if image is missing) */
+.flip-card-front {
+  background-color: #47306B;
+  color: #F3F4F6;
+   border-radius: 25px;
+  
+  
+}
+
+/* Style the back side */
+.flip-card-back {
+  background-color: #47306B;
+  color: white;
+  transform: rotateY(180deg);
+  font-size: 30px;
+  line-height: normal;
+   border-radius: 25px;
+  
+}
+.flip-card-back h1, i{
+    padding: 10px;
+}
+
+ /* Footer */
+footer {
+  background-color: #47306B;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+}
+footer a {
+  color: #ffd700;
+  text-decoration: none;
+}
+
+/* Scroll-to-top Button */
+#topBtn {
+  display: none;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: gainsboro;
+  color: black;
+  border: none;
+  border-radius: 50%;
+  padding: 0.7rem 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+/* Generic fixes */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ensure icons wrap nicely on small screens */
+.icons {
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+.icons i {
+  font-size: 24px;
+  padding: 8px;
+}
+
+/* Better responsiveness for flip card content */
+.flip-card-back p {
+  font-size: 18px;
+  padding: 0 10px;
+  line-height: 1.5;
+}
+
+.flip-card h1 {
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+/* For screens below 380px */
+@media (max-width: 380px) {
+  .flip-card-back p {
+    font-size: 16px;
+  }
+
+  .flip-card h1, .flip-card-back h1 {
+    font-size: 20px;
+  }
+}
